@@ -12,9 +12,23 @@
   --skeleton-color: #D9D9D9;
   --text-color: #313131;
   --text-color-secondary: #6C6C6C;
+
+  --font-family: "Poppins", sans-serif;
+  --text-lg: bold 32px/125% var(--font-family);
+  --text: 16px/150% var(--font-family) ;
+  --text-md: 14px/170% var(--font-family);
+  --text-small: 12px/170% var(--font-family);
 }
 
 body {
-  background-color: var(--text-color-secondary);
+  font: var(--text);
+  color: var(--text-color-secondary);
   background-color: var(--background-color);
 }
+
+/* Amante de viagens, cultura e gastronomia. 🌍✈️ Aqui compartilho as histórias registradas em cada clique, explorando cantinhos fascinantes do nosso planeta a partir da movimentada cidade de São Paulo. 🏙️📸 */
+
+font-family: 'Poppins';
+font-size: 14px;
+line-height: 170%;
+
