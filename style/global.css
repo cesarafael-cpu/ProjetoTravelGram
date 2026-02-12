@@ -26,9 +26,26 @@ body {
   background-color: var(--background-color);
 }
 
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+a:hover {
+  color: var(--brand-color);
+  text-decoration: underline;
+}
+
+.container {
+  padding-inline: 32px;
+  margin-inline: auto;
+}
+
+.bg-surface-color {
+  background-color: var(--background-color);
+}
+
 /* Amante de viagens, cultura e gastronomia. 🌍✈️ Aqui compartilho as histórias registradas em cada clique, explorando cantinhos fascinantes do nosso planeta a partir da movimentada cidade de São Paulo. 🏙️📸 */
 
-font-family: 'Poppins';
-font-size: 14px;
-line-height: 170%;
+
 
